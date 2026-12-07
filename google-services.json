@@ -1,0 +1,93 @@
+{
+  "project_info": {
+    "project_number": "828449545476",
+    "firebase_url": "https://nk-pos-solutions-default-rtdb.firebaseio.com",
+    "project_id": "nk-pos-solutions",
+    "storage_bucket": "nk-pos-solutions.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828449545476:android:20f130741a4131db284451",
+        "android_client_info": {
+          "package_name": "com.aistudio.drivepulse.vrmqtx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "828449545476-l3hr8h2dtn3slnam0dnuiglojarjdn72.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.drivepulse.vrmqtx",
+            "certificate_hash": "2d44dc6ef4de52ba7dab238fe81d8aa743e642c0"
+          }
+        },
+        {
+          "client_id": "828449545476-eo39sl83gckfrl3fo1llco2tgtjubalf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3SgE7AKlCUc9Ut0_GEaxRmyFqFjl8ktU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "828449545476-eo39sl83gckfrl3fo1llco2tgtjubalf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828449545476:android:e51a088c19f278e3284451",
+        "android_client_info": {
+          "package_name": "com.aistudio.vertexerp.kxmqpz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "828449545476-0kmod2cmn72641i0m467ish5ji9cej0g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.vertexerp.kxmqpz",
+            "certificate_hash": "248adadb217677a7f2103a6143d1cd56b9df4ac3"
+          }
+        },
+        {
+          "client_id": "828449545476-d2qmjcf87op3ohfj3kefj10j71f4pkg7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.vertexerp.kxmqpz",
+            "certificate_hash": "42c143cf5ef7ef8a25a82842d768d6e529804b0d"
+          }
+        },
+        {
+          "client_id": "828449545476-eo39sl83gckfrl3fo1llco2tgtjubalf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3SgE7AKlCUc9Ut0_GEaxRmyFqFjl8ktU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "828449545476-eo39sl83gckfrl3fo1llco2tgtjubalf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
