@@ -1,0 +1,6 @@
+{
+  "name": "ORYNTIQ ONE",
+  "description": "ORYNTIQ ONE luxury automotive infotainment cockpit with Obsidian & Champagne Gold telemetry, live GPS navigation, and vehicle personalization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
